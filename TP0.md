@@ -63,7 +63,7 @@ pip install numpy pandas matplotlib scikit-learn
 
 ## 2.3. Jupyter Notebook Setup
 
-[IPython](https://ipython.org/) is a python package that adds many QoL (Quality-of-Life) improvements to your python REPL experience. It also enables Jupyter notebook integration with apps such as JupyterLab by exposing your venv as a kernel.
+[IPython](https://ipython.org/) is a python package that adds many QoL (Quality-of-Life) improvements to your python REPL experience. It also enables Jupyter notebook integration with apps such as JupyterLab by exposing your `venv` as a kernel.
 
 Install in your environment by running:
 
@@ -71,13 +71,15 @@ Install in your environment by running:
 pip install ipykernel
 ```
 
-The Jupyter notebook interface is the *client*. JupyterLab for example is a web app, and it treats each venv as a **kernel**:
+[Jupyter Notebook](https://jupyter.org/) is a document format to for computations heavily used in machine learning and data science. Most of the time, it's displayed in a web interface, and JupyterLab is the official implementation, although VSCode, PyCharm, and other IDEs do have their own implementations.
+
+JupyterLab is a web app written in Python and therefore needs its own `venv`. It treats each `venv` as a **kernel**:
 
 <div aligh="center">
-	<img src="assets/JupyterArch.svg">
+	<img src="assets/excalidraw/JupyterArch.svg">
 </div>
 
-JupyterLab, the official implementation of the jupyter kernel protocole, is a python application and therefore requires its own virtual environment as well! Running JupyterLab on an environment would automatically help it detect the current environment as an available kernel but what if I want to use another virtual environment as a kernel? Then I would need to *register* that other environment as an available kernel:
+JupyterLab, the official implementation of the jupyter kernel protocole, is a python application and therefore requires its own virtual environment as well. Running JupyterLab on an environment would automatically help it detect the current environment as an available kernel but what if I want to use another virtual environment as a kernel? Then I would need to *register* that other environment as an available kernel. From the environment you wish to register, run:
 
 ```sh
 python -m ipykernel install --user --name mlkit --display-name "Python (mlkit)"

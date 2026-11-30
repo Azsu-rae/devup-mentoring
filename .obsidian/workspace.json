@@ -8,21 +8,19 @@
         "type": "tabs",
         "children": [
           {
-            "id": "76aa65adb66f887f",
+            "id": "91def97bb2cbb5be",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "excalidraw",
               "state": {
-                "file": "TP0.md",
-                "mode": "source",
-                "source": false
+                "file": "assets/excalidraw/JupyterArch.md"
               },
-              "icon": "lucide-file",
-              "title": "TP0"
+              "icon": "excalidraw-icon",
+              "title": "JupyterArch"
             }
           },
           {
-            "id": "91def97bb2cbb5be",
+            "id": "f799605c2be9ce44",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -215,11 +213,16 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "91def97bb2cbb5be",
+  "active": "f799605c2be9ce44",
   "lastOpenFiles": [
-    "assets/JupyterArch.md",
-    "assets/JupyterArch.svg",
+    "assets/excalidraw/JupyterArch.md",
+    "assets/excalidraw/JupyterArch.svg",
+    "assets/imgs/python-thesvg-color.svg",
+    "Untitled.md",
+    "assets/imgs",
     "TP0.md",
+    "assets/excalidraw",
+    "assets/imgs/jupyter-thesvg-color.svg",
     "assets"
   ]
 }
