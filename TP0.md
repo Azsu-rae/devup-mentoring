@@ -49,6 +49,12 @@ You can activate it by running the right activation script for your shell:
 .\.venv\Scripts\Activate.ps1
 ```
 
+If Windows or Powershell complains about "execution policy" then you should enable it with:
+
+```sh
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+
 You can now install dependencies into your virtual environment:
 
 ```sh
