@@ -65,6 +65,12 @@ pip install numpy pandas matplotlib scikit-learn
 
 [IPython](https://ipython.org/) is a python package that adds many QoL (Quality-of-Life) improvements to your python REPL experience. It also enables Jupyter notebook integration with apps such as JupyterLab by exposing your venv as a kernel.
 
+Install in your environment by running:
+
+```sh
+pip install ipykernel
+```
+
 The Jupyter notebook interface is the *client*. JupyterLab for example is a web app, and it treats each venv as a **kernel**:
 
 <div aligh="center">
